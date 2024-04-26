@@ -1,6 +1,9 @@
+![An array of possible wheelchairs](https://github.com/Lyinginbedmon/Wheelchairs-2/assets/7865059/c8ccf2fa-bfc1-41c2-a5b9-45c90c081d12)
+
 Wheelchairs are a two-wheeled form of personal transport frequently used by those with mobility impairments (either constant or intermittent). Specifically, the form of wheelchair this mod most resembles is the active wheelchair, which is popular among the physically disabled community for its light weight and ease of use. This is distinct from the hospital wheelchair more popularly seen in media.
 
 ## Crafting
+![The crafting recipe for a wheelchair](https://github.com/Lyinginbedmon/Wheelchairs-2/assets/7865059/e5be0d14-9e66-4327-b070-7afc647b3da9)
 
 Wheelchairs are crafted from any colour of wool, any form of wooden planks, and two [wheels](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Items#wheels) of any kind either side. The wheelchair entity can then be spawned by right-clicking the item on the ground, and the entity itself can be returned to its item form by shift + right-clicking whilst it is not being ridden.
 
