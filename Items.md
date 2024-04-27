@@ -4,4 +4,4 @@ A chair controller is crafted from a redstone torch and an observer. When held i
 
 # Wheels
 
-Wheels come in many forms, available in every vanilla wood type including warped and crimson. They are used to craft wheelchairs and do not need to match the chair or each-other when doing so.
+Wheels come in many forms, available in every vanilla wood type including warped and crimson, crafted with 4 planks around a stick. They are used to craft wheelchairs and do not need to match the chair or each-other when doing so.
