@@ -12,20 +12,24 @@ Wheelchairs are crafted from any colour of wool, any form of wooden planks, and 
 Wheelchairs share many properties with other vehicles or mounts in vanilla Minecraft, as well as several notable differences to ensure players suffer minimal detriment from never leaving them. Wheelchairs are able to sprint, can climb one-block-tall edges, and share the movement speed of their user. This means that, among other things, if the user has the Speed effect, the wheelchair will appropriately move faster. Additionally, sprinting whilst riding a wheelchair will consume the rider's hunger bar.
 
 The two key distinctions of wheelchairs from other modes of transport are portal usage and Chairspace.
-* When ridden, a wheelchair can pass through Nether and End portals and will carry their rider with them, appearing on the other side and automatically reconnecting with them.
+* When ridden, a wheelchair can pass through Nether and End portals and will carry their rider with them, appearing on the other side and automatically reconnecting with them. Similarly, if the rider uses an Ender Pearl or is teleported by most other means, the wheelchair will travel with them.
 * "Chairspace" is an extradimensional storage for wheelchairs when their rider is currently unavailable, such as because they have recently died or because they are in Spectator mode. When the rider respawns or leaves Spectator mode, their chair reappears and reconnects as with portal transit. In the specific case of death, the chair will drop all items it is carrying (if any) unless the keepInventory gamerule has been enabled.
 
 Lastly, for user convenience, if you are riding a wheelchair and begin riding a different vehicle or mount (such as a horse or boat), and there are no items stored in your wheelchair, it will return to its item form and attempt to store itself in your inventory.
 
 ## Upgrades
 
-In order to fine-tune the wheelchair to the user's preferences, a number of upgrades exist for wheelchairs. They cannot be removed once applied and are retained when the wheelchair is converted to its item form. There is currently no limit to how many upgrades a chair can have, though this may change in future.
+In order to fine-tune the wheelchair to the user's preferences, a number of upgrades exist for wheelchairs. They cannot be removed once applied and are retained when the wheelchair is converted to its item form. There is currently no limit to how many upgrades a chair can have, though this may change in future, and all upgrades must be mutually compatible to be placed on the same wheelchair.
 
 Upgrades are always applied by sneak + right-clicking the chair with the corresponding item.
 
 ### Diving
 
 Applied using Leather, this upgrade enables a wheelchair to "jump" whilst submerged in water, allowing for underwater exploration. This upgrade is incompatible with the Floating and Powered upgrades.
+
+### Gliding
+
+Applied using an Elytra, wheelchairs with this upgrade can freely jump and, if a jump is performed in mid-air, can enter a familiar gliding state! Whilst there is a sharp loss in momentum initially, users may make use of Firework Rockets to drastically increase velocity as one might expect. This upgrade is incompatible with the Powered upgrade.
 
 ### Floating
 
@@ -45,4 +49,9 @@ By affixing a small Chest to it, a wheelchair can gain 15 inventory slots. These
 
 ## Enchanting
 
-Wheelchairs are not compatible with most enchantments, but can be given the Depth Strider, Frost Walker, Fire Protection, or Respiration enchantments. These function largely as expected, with the exception of Fire Protection and Respiration. Fire Protection grants the Fire Resistance effect to the rider whilst they are not currently on fire, and Respiration grants Water Breathing while they are not submerged in water. These status effects are proportional to the level of the corresponding enchantment. Enchanted wheelchairs can be distinguished by their glowing wheels.
+Wheelchairs are not compatible with most enchantments, but can receive a handful either from anvils or enchanting tables. Enchanted wheelchairs can be distinguished by their glowing wheels.
+
+* Depth Strider increases wheelchair speed when on solid ground underwater
+* Fire Protection grants the rider the Fire Resistance status effect whilst they are not on fire, proportional to the level of the enchantment
+* Respiration grants the rider the Water Breathing status effect whilst they are not submerged in water, proportional to the level of the enchantment
+* Frost Walker causes water source blocks in the vicinity of the wheelchair to be temporarily frozen.
