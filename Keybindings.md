@@ -1,0 +1,11 @@
+# Open Wheelchair Inventory
+
+**Default value**: C
+
+If a wheelchair is equipped with the [Storage upgrade](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Wheelchairs#storage), this key allows a rider to open it. This is unlike the inventory screens of other vehicles, as it allows the user to retain access to their own inventory screen, including its crafting grid.
+
+# Toggle dismount locking
+
+**Default value**: X
+
+Dismount locking is a special feature that is not unique to wheelchairs. A client-side config determines its default state (ON or OFF), and whilst turned on will prevent the player from dismounting their vehicle when sneaking as they otherwise would. This allows for shift+rclick interacts to be performed without leaving the vehicle, as well as to avoid falling off of ledges in the case of wheelchairs. The state of this feature is announced in chat whenever it is changed as well as when the player first logs in to a given world, and is not persistent.
