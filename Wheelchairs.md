@@ -5,7 +5,9 @@ Wheelchairs are a two-wheeled form of personal transport frequently used by thos
 ## Crafting
 ![The crafting recipe for a wheelchair](https://github.com/Lyinginbedmon/Wheelchairs-2/assets/7865059/e5be0d14-9e66-4327-b070-7afc647b3da9)
 
-Wheelchairs are crafted from any colour of wool, any form of wooden planks, and two [wheels](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Items#wheels) of any kind either side. The wheelchair entity can then be spawned by right-clicking the item on the ground, and the entity itself can be returned to its item form by shift + right-clicking whilst it is not being ridden.
+Wheelchairs are crafted from any colour of wool, any form of wooden planks, and two [wheels](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Items#wheels) of any kind either side.
+
+The wheelchair entity can then be spawned by right-clicking the item on the ground, and the entity itself can be returned to its item form by shift + right-clicking whilst it is not being ridden.
 
 ## Properties
 
