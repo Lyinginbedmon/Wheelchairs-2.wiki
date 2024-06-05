@@ -1,3 +1,8 @@
+# Canes [Upcoming feature]
+![Crafting of an oak cane with a bone handle](https://github.com/Lyinginbedmon/Wheelchairs-2/assets/7865059/29922dec-6861-42d7-8935-1521db6d5c7a)
+
+Canes are very similar to crutches, in that they are cosmetic items with adjustments to biped animation and are preserved when the owner dies. They have a wide variety of primary materials as well as handles.
+
 # Chair Controller
 
 A chair controller is crafted from a redstone torch and an observer. When held in either hand, if the user is riding a wheelchair with the Powered upgrade, it will cause the wheelchair to face the direction the user is looking and constantly travel in that direction. It can also be right-clicked to give a temporary gradual speed boost.
