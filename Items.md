@@ -21,5 +21,6 @@ Crutches are entirely decorative but will alter the animation of bipeds holding 
 Crutches can be made with any type of planks and can be dyed after crafting. Additionally, when a player dies and respawns, crutches respawn with them and retain their inventory slot (ie. if you die with a crutch in your offhand, you will respawn with a crutch in your offhand).
 
 # Wheels
+![Crafting an oak wheel](https://github.com/Lyinginbedmon/Wheelchairs-2/assets/7865059/6cda87d2-d04f-480a-b2a1-4f00ddab58cc)
 
-Wheels come in many forms, available in every vanilla wood type including warped and crimson, crafted with 4 planks around a stick. They are used to craft wheelchairs and do not need to match the chair or each-other when doing so.
+Wheels come in many forms, available in every vanilla wood type including warped and crimson, crafted with 4 slabs around a stick. They are used to craft wheelchairs and do not need to match the chair or each-other when doing so.
