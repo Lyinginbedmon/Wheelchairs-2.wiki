@@ -21,5 +21,5 @@ A cane with the Hollowed enchantment can be used to store an item to retrieve at
 
 The server config provides the following possible settings for what can go inside a cane, in the SwordCaneFilter entry:
 * ENCHANT (default) - Only items with the Slim enchantment, which is only applicable to swords and incurs a -2 damage penalty
-* ALLOW_LIST - Only items with the cane_filter item tag (which includes all vanilla swords by default)
-* DENY_LIST - Only items without the cane_filter item tag
+* ALLOW_LIST - Only items with the `cane_filter` item tag (which includes all vanilla swords by default)
+* DENY_LIST - Only items without the `cane_filter` item tag
