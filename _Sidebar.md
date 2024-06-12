@@ -1,0 +1,5 @@
+# [Home](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki)
+* ## [Items](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Items)
+* * #### [Canes](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Canes)
+* * #### [Wheelchairs](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Wheelchairs)
+* ## [Keybindings](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Keybindings)
