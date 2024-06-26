@@ -21,9 +21,9 @@ Lastly, for user convenience, if you are riding a wheelchair and begin riding a 
 
 ## Upgrades
 
-In order to fine-tune the wheelchair to the user's preferences, a number of upgrades exist for wheelchairs. They are retained when the wheelchair is converted to its item form, and can be removed in reverse order of application by right-clicking the wheelchair with any axe item whilst sneaking (upcoming feature). There is no limit to how many upgrades a chair can have, though all upgrades must be mutually compatible to be placed on the same wheelchair.
+In order to fine-tune the wheelchair to the user's preferences, a number of upgrades exist for wheelchairs. They are retained when the wheelchair is converted to its item form. There is no limit to how many upgrades a chair can have, though all upgrades must be mutually compatible to be placed on the same wheelchair.
 
-Upgrades are always applied by sneak + right-clicking the chair with the corresponding item.
+Upgrades are always applied by sneak + right-clicking the chair with the corresponding item. They can be removed in reverse order of application (ie. latest to oldest) by right-clicking the wheelchair with any axe item whilst sneaking (upcoming feature)
 
 ### Diving
 
