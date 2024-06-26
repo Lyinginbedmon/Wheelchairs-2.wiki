@@ -6,7 +6,7 @@ A walker (more specifically for this mod, a rollator, as distinguished by its wh
 # Usage
 Walkers are crafted as items and then placed to spawn their entity form, similar to wheelchairs. Also like wheelchairs, right-clicking them whilst sneaking will revert them to their item form, and they are also integrated with Chairspace to follow their user when they teleport, respawn, or use Spectator mode.
 
-To use a walker, simply right-click it. This will cause it to stop colliding with you and position itself directly infront of you, a position it will maintain until either you have no empty hand (left or right) or are too far away.
+To use a walker, simply right-click it. This will cause it to stop colliding with you and position itself directly infront of you, a position it will maintain until either you have no empty hand (left or right) or are too far away. Additionally, a user can only use one walker at a time and cannot use them whilst riding any vehicle.
 
 # Upgrades
 When right-clicked with a chest whilst sneaking, the walker gains a 15 slot inventory space. This inventory can be accessed by looking at the walker and pressing the [wheelchair inventory key](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Keybindings#open-wheelchair-inventory). Any items inside of this inventory are ejected if the walker is returned to item form or when their user dies (if keepInventory is not active).
