@@ -2,7 +2,7 @@
 
 **Default value**: C
 
-If a wheelchair is equipped with the [Storage upgrade](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Wheelchairs#storage), this key allows a rider to open it. This is unlike the inventory screens of other vehicles, as it allows the user to retain access to their own inventory screen, including its crafting grid.
+If a wheelchair is equipped with the [Storage upgrade](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Wheelchairs#storage), or the player is looking at a walker with a chest, this key allows them to open it. This is unlike the inventory screens of other vehicles, as it allows the user to retain access to their own inventory screen, including its crafting grid.
 
 # Toggle dismount locking
 
