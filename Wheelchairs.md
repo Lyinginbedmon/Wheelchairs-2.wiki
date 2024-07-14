@@ -39,7 +39,7 @@ Applied using a Pumpkin, wheelchairs with this upgrade automatically float to th
 
 ### Handles
 
-Applied using Iron Bars, wheelchairs with this upgrade can be right-clicked when ridden to bind to the player much like a [walker](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Walkers). If the rider so desires, they can break this binding using the Untie button in the wheelchair inventory screen, which also prevents new bindings being made for 3 seconds.
+Applied using Iron Bars, wheelchairs with this upgrade are [Parented Entities](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Parented-Entities) that can be right-clicked when ridden to bind to the player much like a [walker](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Walkers). If the rider so desires, they can break this binding using the Untie button in the wheelchair inventory screen, which also prevents new bindings being made for 3 seconds.
 
 ### Netherite
 
