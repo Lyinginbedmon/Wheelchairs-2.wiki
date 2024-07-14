@@ -10,7 +10,7 @@ Canes are crafted using a stick, a stripped log of any vanilla type, and an appr
 Currently-available handle options:
 * Buttons of all vanilla wood types
 * Bone
-* Iron or gold ingots
+* Iron, copper, or gold ingots
 * Skeleton or Wither Skeleton skulls
 
 The exact recipe for what items result in what handle can be modified with a recipe datapack like any other. The arrangement of the cane crafting recipe cannot be changed, but the log ingredient can be altered similarly.
