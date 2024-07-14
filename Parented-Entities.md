@@ -4,4 +4,4 @@ Once engaged, typically by right-clicking, the child entity stays locked in a re
 
 The binding is not actually persistent, but interactions with Chairspace can produce the appearance that it is such. It can also be broken if the child entity loses track of the parent or the parent is (somehow) too far away from the child.
 
-A given player may have only one child entity at a time, and binding a new one will unbind any others.
+A given player may have only one child entity at a time, and binding a new one will unbind any others. Additionally, child entities are unbound if their parent gets in a vehicle.
