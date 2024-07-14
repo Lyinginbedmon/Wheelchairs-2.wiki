@@ -15,4 +15,6 @@ Crutches can be made with any type of planks and can be dyed after crafting. Add
 Wheels come in many forms, available in every vanilla wood type including warped and crimson, as well as in metal forms, crafted with 4 slabs or ingots around a stick. They are used to craft wheelchairs, walkers, and wheeled stools and do not need to match the chair or each-other when doing so.
 
 # Wheeled Stool
-A wheeled stool is a rideable entity that can travel up half-blocks but does not have any special properties. It's just a convenient means of getting off your feet while at home.
+![Crafting recipe for a wheeled stool](https://github.com/user-attachments/assets/7fdc7884-bcf6-4c49-9825-bb5ed5e5a6dc)
+
+A wheeled stool is a rideable entity that can travel up half-blocks but does not have any special properties. It's just a convenient means of getting off your feet while at home. They are crafted using any wool, any two wheels, an iron ingot, and iron bars.
