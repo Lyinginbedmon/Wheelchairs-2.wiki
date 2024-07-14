@@ -5,7 +5,7 @@ It is one of a few examples of [Parented Entities](https://github.com/Lyinginbed
 # Crafting
 ![Crafting recipe for an oak walker with oak wheels](https://github.com/user-attachments/assets/f2b107b8-5b96-478a-9992-7b8ed41391e8)
 
-Walkers are crafted using two logs, two sticks, a plank, and any two wheels.
+Walkers are crafted using two logs, two sticks, a plank, and any two wheels. Like wheelchairs, the wheels used are retained in the crafted item and visible in the entity form.
 
 # Usage
 Walkers are crafted as items and then placed to spawn their entity form, similar to wheelchairs. Also like wheelchairs, right-clicking them whilst sneaking will revert them to their item form, and they are also integrated with [Chairspace](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Chairspace) to follow their user when they teleport, respawn, or use Spectator mode.
