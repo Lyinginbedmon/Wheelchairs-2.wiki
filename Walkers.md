@@ -1,5 +1,7 @@
 A walker (more specifically for this mod, a rollator, as distinguished by its wheels) is a mobility aid used to assist those with limited but still useful walking capacity, especially the elderly but also including a wide number of age-agnostic chronic medical conditions affecting walking ability.
 
+It is one of a few examples of [Parented Entities](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Parented-Entities).
+
 # Crafting
 ![Crafting recipe for an oak walker with oak wheels](https://github.com/user-attachments/assets/f2b107b8-5b96-478a-9992-7b8ed41391e8)
 
