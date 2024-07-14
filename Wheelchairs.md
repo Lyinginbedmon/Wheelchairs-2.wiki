@@ -37,9 +37,17 @@ Applied using an Elytra, wheelchairs with this upgrade can freely jump and, if a
 
 Applied using a Pumpkin, wheelchairs with this upgrade automatically float to the surface when submerged in water. This upgrade is incompatible with the Diving upgrade, which serves the opposite function.
 
+### Handles
+
+Applied using Iron Bars, wheelchairs with this upgrade can be right-clicked when ridden to bind to the player much like a [walker](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/Walkers). If the rider so desires, they can break this binding using the Untie button in the wheelchair inventory screen, which also prevents new bindings being made for 3 seconds.
+
 ### Netherite
 
-Applied using a Netherite ingot, wheelchairs with this upgrade will not be destroyed by fire or lava when in item form. Additionally, if the wheelchair has the Frost Walker enchantment, it will also freeze lava temporarily similarly to water. This makes travel through the Nether much easier.
+Applied using a Netherite ingot, wheelchairs with this upgrade will not be destroyed by fire or lava when in item form. Additionally, if the wheelchair has the Frost Walker enchantment it will also freeze lava temporarily similarly to water, and if it has the Floating upgrade it will apply to lava as well. This makes travel through the Nether much easier.
+
+### Placer
+
+Applied using a Dispenser, wheelchairs with this upgrade gain a special inventory slot that only accepts blocks and cannot be shift-clicked into. As long as the wheelchair is on solid ground, the upgrade will attempt to place a block from its inventory directly beneath the wheelchair roughly every 1/4 second, making bridging much more practical.
 
 ### Powered
 
