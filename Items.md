@@ -1,4 +1,5 @@
 # Chair Controller
+![Crafting of a chair controller](https://github.com/user-attachments/assets/32d0ca67-6712-4ac7-a40d-3f3aebb0b0fa)
 
 A chair controller is crafted from a redstone torch and an observer. When held in either hand, if the user is riding a wheelchair with the Powered upgrade, it will cause the wheelchair to face the direction the user is looking and constantly travel in that direction. It can also be right-clicked to give a temporary gradual speed boost.
 
