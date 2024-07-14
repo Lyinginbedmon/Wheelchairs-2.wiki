@@ -12,4 +12,4 @@ Crutches can be made with any type of planks and can be dyed after crafting. Add
 # Wheels
 ![Crafting an oak wheel](https://github.com/Lyinginbedmon/Wheelchairs-2/assets/7865059/6cda87d2-d04f-480a-b2a1-4f00ddab58cc)
 
-Wheels come in many forms, available in every vanilla wood type including warped and crimson, crafted with 4 slabs around a stick. They are used to craft wheelchairs and do not need to match the chair or each-other when doing so.
+Wheels come in many forms, available in every vanilla wood type including warped and crimson, as well as in metal forms, crafted with 4 slabs or ingots around a stick. They are used to craft wheelchairs, walkers, and wheeled stools and do not need to match the chair or each-other when doing so.
