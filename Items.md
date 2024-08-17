@@ -10,6 +10,10 @@ Crutches are entirely decorative but will alter the animation of bipeds holding 
 
 Crutches can be made with any type of planks and can be dyed after crafting. Additionally, when a player dies and respawns, crutches respawn with them and retain their inventory slot (ie. if you die with a crutch in your offhand, you will respawn with a crutch in your offhand).
 
+# Service Vest [Upcoming feature]
+
+Service vests are a dyeable item that can be applied to a tamed/trusting animal (wolf, cat, parrot, or fox). If an animal would die whilst wearing a service vest, they are instead reduced to 1 health and stored in Chairspace until their owner next sleeps. Additionally, they passively regain 1 health per minute until reaching their max health.
+
 # Wheels
 ![Crafting an oak wheel](https://github.com/Lyinginbedmon/Wheelchairs-2/assets/7865059/6cda87d2-d04f-480a-b2a1-4f00ddab58cc)
 
