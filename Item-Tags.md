@@ -2,7 +2,7 @@ In addition to collection tags for wheelchairs, walkers, canes, and crutches, Wh
 
 # #wheelchairs:preserved
 
-This tag includes all above-noted collection tags as well as the Speech Tablet. Any item with this tag will not be dropped on the player's death and will retain its position inside of their inventory.
+This tag includes all above-noted collection tags as well as the [Speech Tablet](https://github.com/Lyinginbedmon/Wheelchairs-2/wiki/). Any item with this tag will not be dropped on the player's death and will retain its position inside of their inventory.
 
 # #wheelchairs:cane_filter
 
